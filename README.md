@@ -1,8 +1,8 @@
 # EMBER CLASH — Two-Player Fighting Game
 
-[![make.fun](https://make.fun/badges/entry/bowxxx/two-player-fighting-game)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun](https://make.fun/badges/build/bowxxx/two-player-fighting-game)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun](https://make.fun/badges/play/bowxxx/two-player-fighting-game)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/bowxxx/two-player-fighting-game/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/bowxxx/two-player-fighting-game/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 An original two-player fighting game for the [make.fun bounty "Make the best two-player fighting game"](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200). Two fighters share one screen and one keyboard on a dusk rooftop arena — first to 2 rounds takes the roof.
 
